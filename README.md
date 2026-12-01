@@ -1,7 +1,7 @@
 
 ![Octorn Config Converter](Octorn%20Config%20Converter.png)
 
-# Octorn Config Converter
+# OCM Config Converter
 
 **Free DayZ Modding Tool | Developed by Octorn_MODS**
 
