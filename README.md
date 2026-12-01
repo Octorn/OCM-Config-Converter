@@ -18,7 +18,7 @@ Octorn Config Converter is a free and user-friendly tool designed to simplify th
 
 ## 🖼️ Screenshot
 
-![Octorn Config Converter Interface](Config%20Converter.png)
+
 
 ## 📥 Download
 
