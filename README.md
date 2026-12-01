@@ -7,7 +7,7 @@
 
 ## 📖 Description
 
-Octorn Config Converter is a free and user-friendly tool designed to simplify the conversion of configuration files between BIN and CPP formats for DayZ modders.
+OCM Config Converter is a free and user-friendly tool designed to simplify the conversion of configuration files between BIN and CPP formats for DayZ modders.
 
 ## ⚙️ Features
 
@@ -36,17 +36,17 @@ Octorn Config Converter is a free and user-friendly tool designed to simplify th
 3. Launch Octorn Config Converter.
 4. Select your configuration files and start the conversion.
 
-## 📦 Octorn DayZ Tools – Complete Bundle
+## 📦 OCM DayZ Tools – Complete Bundle
 
 Discover more tools designed to simplify your DayZ modding workflow:
 
-- Octorn Config Converter
-- Octorn Texture Converter
-- Octorn XML Validator
-- Octorn Config Editor
-- Octorn Types Generator
-- Octorn Types Editor
-- Octorn Addon Builder
+- OCM Config Converter
+- OCM Texture Converter
+- OCM XML Validator
+- OCM Config Editor
+- OCM Types Generator
+- OCM Types Editor
+- OCM Addon Builder
 
 ## 💬 Community & Support
 
