@@ -1,5 +1,5 @@
 
-![Octorn Config Converter](Octorn%20Config%20Converter.png)
+
 
 # OCM Config Converter
 
